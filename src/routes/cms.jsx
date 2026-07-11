@@ -46,7 +46,7 @@ const Cms = () => {
   // 1. GET API - Data loading logic
   const fetchWoodsData = async () => {
     try {
-      const response = await fetch("http://localhost:5000/api/woods");
+      const response = await fetch("https://mywoods-backend-r8k3.onrender.com/api/woods");
       const result = await response.json();
       if (Array.isArray(result)) {
         setData(result);
@@ -78,7 +78,7 @@ const Cms = () => {
         image,
       };
 
-      const response = await fetch("http://localhost:5000/api/woods", {
+      const response = await fetch("https://mywoods-backend-r8k3.onrender.com/api/woods", {
         method: "POST",
         headers: {
           "content-type": "application/json",
@@ -110,7 +110,7 @@ const Cms = () => {
         image,
       };
 
-      const response = await fetch("http://localhost:5000/api/woods/" + idData, {
+      const response = await fetch("https://mywoods-backend-r8k3.onrender.com/api/woods/" + idData, {
         method: "PUT",
         headers: {
           "content-type": "application/json",
@@ -132,7 +132,7 @@ const Cms = () => {
   const callDeleteAPI = async () => {
     const token = localStorage.getItem("token");
     try {
-      const response = await fetch("http://localhost:5000/api/woods/" + idData, {
+      const response = await fetch("https://mywoods-backend-r8k3.onrender.com/api/woods/" + idData, {
         method: "DELETE",
         headers: {
           "content-type": "application/json",

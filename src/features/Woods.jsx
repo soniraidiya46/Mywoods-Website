@@ -7,7 +7,7 @@ const WoodsPage = () => {
   useEffect(() => {
     const fetchWoods = async () => {
       try {
-        const response = await fetch("http://localhost:5000/api/woods"); 
+        const response = await fetch("https://mywoods-backend-r8k3.onrender.com/api/woods"); 
         const result = await response.json();
         
         console.log("Backend se ye data aaya:", result); // Debugging ke liye terminal/console me check karne ke liye
